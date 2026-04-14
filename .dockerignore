@@ -1,0 +1,10 @@
+.git
+.gitignore
+.idea
+.venv
+.ruff_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
